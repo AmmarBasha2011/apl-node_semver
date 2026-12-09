@@ -1,20 +1,20 @@
 {
-  "name": "node_semver",
-  "package": "node-semver",
-  "version": "1.0.0",
-  "title": "مكتبة node_semver — مكتبة nodesemver للغة APL للغة APL",
-  "description": "مكتبة nodesemver للغة APL. كلمات عربية للغة APL تلف حزمة nodesemver.",
-  "entry": "node_semver_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "node-semver"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "node_semver"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-node_semver"
+ "name": "node_semver",
+ "package": "node-semver",
+ "version": "1.0.0",
+ "title": "مكتبة node_semver للغة APL",
+ "description": "مكتبة nodesemver للغة APL. كلمات عربية للغة APL تلف حزمة nodesemver.",
+ "entry": "node_semver_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "node-semver"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "node_semver"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-node_semver"
 }
