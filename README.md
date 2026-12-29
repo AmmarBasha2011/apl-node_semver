@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة node_semver للغة APL
 
 مكتبة nodesemver للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nodesemver`.
